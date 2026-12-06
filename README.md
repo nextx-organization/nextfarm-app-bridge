@@ -70,3 +70,16 @@ Events: `theme.changed`, `locale.changed`, `record.updated`, `saveBar.save`, `sa
 - `navigate` only accepts in-product paths; `print` only accepts URLs on your own origin.
 
 Docs: https://developers.nextfarm.vn/docs/apps
+
+## UI kit (`/ui`)
+
+Embedded pages look like NextFarm — same tokens, light/dark follows the user's theme.
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/@nextfarm/app-bridge@2/dist/app-bridge.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@nextfarm/app-bridge@2/dist/app-ui.min.js"></script>
+<script>NextFarm.createApp().then(nx => NextFarmUI.mountUi({ app: nx }))</script>
+```
+
+Plain `button`, `input`, `select`, `textarea`, `table` are styled; components `<nx-card>`, `<nx-badge>`, `<nx-banner>`,
+`<nx-stat>`, `<nx-empty>`, `<nx-spinner>`, `<nx-tabs>`.
